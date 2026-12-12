@@ -24,11 +24,13 @@ layout:
 
 Sell gift boxes, snack boxes, capsule wardrobes, beauty kits, samplers and hampers, with no code and no add-on fees.
 
+{% hint style="info" %}
+**New in 2.1:** Product bundles, Frequently bought together, a Product finder quiz and a step-by-step gift box flow. [See what's new →](whats-new-2-1.md)
+{% endhint %}
+
 {% hint style="success" %}
 **100% free.** Every feature is included. No premium tier, no subscription, no account, and no external services. Fonts and scripts are bundled locally.
 {% endhint %}
-
-# Productboxs-Doc
 
 ## Start here
 
@@ -46,7 +48,7 @@ Go from install to a live box in about five minutes.
 {% column %}
 ### 🎯 Pick a campaign type
 
-Tiered discount, fixed box size, or a bundle price. Learn which one fits your offer.
+Six types: buy more save more, build a box, X for $Y, product bundles, frequently bought together and a product finder quiz.
 
 {% content-ref url="guides/campaign-types.md" %}
 [campaign-types.md](guides/campaign-types.md)
@@ -81,9 +83,11 @@ Ten responsive templates, your colours and fonts, previewed live inside your the
 | | |
 | --- | --- |
 | 📈 **Higher order value** | Tiered discounts and "buy more, save more" milestones encourage bigger carts. |
-| 🎁 **Guided gift boxes** | Optional gift wrap and a personal gift message, all in the same flow. |
+| 🎁 **Guided gift boxes** | A step-by-step flow with gift wrap, To and From names and a no-prices packing slip. |
+| 🧭 **Product finder quiz** | A few questions, then a set picked for each shopper. |
+| 🛒 **Product page add-ons** | Frequently bought together under Add to cart, with a growing discount. |
 | 🧩 **Simple and variable** | Mix simple products and individual variations in one box. |
-| 🛒 **Works with WooCommerce** | Classic and block Cart and Checkout, HPOS, and WooPayments Multi-Currency. |
+| 🧰 **Works with WooCommerce** | Classic and block Cart and Checkout, HPOS, and WooPayments, CURCY and FOX currency switchers. |
 | 🔒 **Private by design** | No CDN, no telemetry, no license checks. Analytics stay in your database. |
 | ⚡ **Fast to set up** | A guided editor with a live, theme-aware preview on desktop, tablet and mobile. |
 

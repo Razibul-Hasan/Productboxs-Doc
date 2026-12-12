@@ -12,7 +12,9 @@ This walkthrough creates a **"Pick any 3"** bundle and puts it on a page.
 {% step %}
 ### Create the box
 
-Go to **ProductBoxes → Boxes** and click **Create box**. Give it a name. The name is for you only, shoppers never see it.
+Go to **ProductBoxes → Boxes** and click **Create box**. Give it a name and choose how the discount works. For this tutorial pick **X for $Y deal**, then click **Create and pick products**.
+
+<figure><img src="../.gitbook/assets/v2.1/create-box-types.webp" alt="The Create a box dialog with six campaign types"><figcaption><p>Name the box and pick one of six campaign types.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -28,19 +30,19 @@ Drag picked products to set the order shoppers see them in.
 {% step %}
 ### Set the offer
 
-Click **Continue to discounts** and choose a campaign type. For this tutorial pick **Bundle price**, set **Items in the bundle** to `3` and enter your price.
+Click **Next: Bundle price**. Set **Items in the bundle** to `3` and enter your price.
 {% endstep %}
 
 {% step %}
 ### Pick a look
 
-Click **Continue to design**, choose a template, and adjust colours if you like. Switch the preview between **Desktop**, **Tablet** and **Mobile** as you go.
+Click **Next: Look**, choose a template, and adjust colours if you like. Switch the preview between **Desktop**, **Tablet** and **Mobile** as you go.
 {% endstep %}
 
 {% step %}
 ### Publish
 
-Click **Continue to publish**. Choose where shoppers should find the box:
+Click **Next: Publish**. Choose where shoppers should find the box:
 
 * **Create a new page**: ProductBoxes makes the page and adds the box.
 * **Add to a page I have**: pick an existing page and it goes at the top.

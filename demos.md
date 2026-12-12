@@ -18,9 +18,9 @@ Watch the ProductBoxes demo video
 
 | Demo | Campaign type | Try this |
 | --- | --- | --- |
-| [Capsule wardrobe box](https://bestwebexpert.com/capsule-wardrobe-box/) | Tiered discount | Add items one by one and watch the progress bar unlock the next tier. |
-| [Gift box builder](https://bestwebexpert.com/gift-box-builder/) | Fixed box size | Fill every slot, then add gift wrap and a message. |
-| [Shirt bundle](https://bestwebexpert.com/shirt-bundle/) | Bundle price | Pick any 3 and see the single bundle price. |
+| [Capsule wardrobe box](https://bestwebexpert.com/capsule-wardrobe-box/) | Buy more, save more | Add items one by one and watch the progress bar unlock the next tier. |
+| [Gift box builder](https://bestwebexpert.com/gift-box-builder/) | Build a box | Fill every slot, then add gift wrap and a message. |
+| [Shirt bundle](https://bestwebexpert.com/shirt-bundle/) | X for $Y deal | Pick any 3 and see the single bundle price. |
 
 {% hint style="info" %}
 Open a demo on your phone too. Every template switches to a sticky summary and a bottom sheet on mobile.

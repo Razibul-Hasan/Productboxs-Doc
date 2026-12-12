@@ -36,7 +36,7 @@ Yes. Simple products and individual variations are supported, so shoppers can mi
 
 <summary>Can I offer fixed-price bundles like "any 3 for $18"?</summary>
 
-Yes. Choose **Bundle price** and set the number of items and the total price.
+Yes. Choose **X for $Y deal** and set the number of items and the total price.
 
 </details>
 
@@ -44,7 +44,7 @@ Yes. Choose **Bundle price** and set the number of items and the total price.
 
 <summary>Can I offer bulk or tiered discounts?</summary>
 
-Yes. Use **Tiered discount** to give bigger discounts as shoppers add more items.
+Yes. Use **Buy more, save more** to give bigger discounts as shoppers add more items.
 
 </details>
 
@@ -66,9 +66,41 @@ Yes to all three. See [Compatibility](reference/compatibility.md).
 
 <details>
 
-<summary>Will updating to 2.0 delete my data?</summary>
+<summary>What's the difference between a Product bundle and an X for $Y deal?</summary>
 
-No. Campaigns, boxes, settings, orders and analytics are preserved through versioned migrations.
+With an **X for $Y deal**, shoppers pick any items from your list for one price. With a **Product bundle**, you choose the exact set and shoppers get the best price for keeping all of it. See [Product bundle](guides/product-bundle.md).
+
+</details>
+
+<details>
+
+<summary>Can I show bundle offers on product pages?</summary>
+
+Yes. Use **Frequently bought together** to add a block under **Add to cart** on the product pages you choose. See [Frequently bought together](guides/frequently-bought-together.md).
+
+</details>
+
+<details>
+
+<summary>Does the product finder quiz use AI or an outside service?</summary>
+
+No. Each answer points to your own categories, tags, attributes or price ranges, and the matching runs on your store. See [Product finder quiz](guides/product-finder-quiz.md).
+
+</details>
+
+<details>
+
+<summary>I deleted a box by mistake. Can I get it back?</summary>
+
+Yes, for 30 days. Open **Boxes → Trash** and click **Restore**.
+
+</details>
+
+<details>
+
+<summary>Will updating to 2.1 delete my data?</summary>
+
+No. 2.1 makes no data changes, and campaigns, boxes, settings, orders and analytics are preserved through versioned migrations.
 
 </details>
 

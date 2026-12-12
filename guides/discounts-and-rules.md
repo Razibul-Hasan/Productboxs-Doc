@@ -4,14 +4,14 @@ description: Set the offer, the limits and the optional extras for a box.
 
 # Discounts and rules
 
-The **Discounts** step is where you define how a box is priced and what shoppers can and cannot do.
+The editor's second step (**Discount**, **Box sizes**, **Bundle price**, **Set discount** or **Result**, depending on the campaign type) is where you define how a box is priced and what shoppers can and cannot do.
 
 ## Basics
 
 | Field | What it does |
 | --- | --- |
 | **Campaign name** | For you only. Shoppers do not see it. |
-| **Campaign type** | Tiered discount, fixed box size or bundle price. |
+| **Campaign type** | One of six types, chosen when you create the box. Change it in the **Box type** panel. See [Choose a campaign type](campaign-types.md). |
 | **Discount type** | Percent or fixed amount. |
 | **Headline / Short intro** | Text above the builder. Lead with the number. |
 
