@@ -2,6 +2,7 @@
 
 * [Welcome](README.md)
 * [What's new in 3.0](whats-new-3-0.md)
+* [What's new in 2.1](whats-new-2-1.md)
 * [Live demos](demos.md)
 
 ## Getting started
