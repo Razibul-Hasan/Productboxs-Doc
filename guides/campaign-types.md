@@ -1,119 +1,111 @@
 ---
-description: Six ways to sell more with one plugin. Pick the campaign type that fits your offer.
+description: Seven ways to sell more with one plugin. Pick the campaign type that fits your offer.
 ---
 
 # Choose a campaign type
 
-Every box uses one of **six campaign types**. You choose it when you click **Create box**, and you can change it later in the **Box type** panel on the editor's second step, before the first order.
+A campaign starts with one question: **What do you want to offer?** Go to **ProductBoxes → Campaigns**, click **Create campaign** and pick one of seven types.
 
-<figure><img src="../.gitbook/assets/v2.1/create-box-types.webp" alt="The Create a box dialog showing six campaign types"><figcaption><p>The Create a box dialog. The bottom row was added in 2.1.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/new-campaign.webp" alt="The New campaign screen: seven campaign types, each with a drawing, one line of explanation and a Start button"><figcaption><p>Each card says in one line what shoppers get.</p></figcaption></figure>
 
-## Shoppers build their own box
+{% hint style="info" %}
+**Not sure?** Start with **Buy more, save more**. It works with almost any products, and the progress bar invites shoppers to add one more.
+{% endhint %}
 
-{% tabs %}
-{% tab title="Buy more, save more" %}
-**The more they add, the more they save.** *(Called "Tiered discount" before 2.1.)*
-
-You define tiers, each unlocking at an item count. As shoppers fill the box, the discount steps up and the progress bar shows how far the next tier is.
-
-| When the box has | Discount |
-| --- | --- |
-| 3 items | 5% off |
-| 5 items | 10% off |
-| 8 items | 20% off |
-
-Discounts can be a **percent** or a **fixed amount**.
-
-**Great for:** volume pricing, snack and sample boxes, "buy more, save more" promotions.
-{% endtab %}
-
-{% tab title="Build a box" %}
-**Shoppers pick a size, then fill every slot.** *(Called "Fixed box size" before 2.1.)*
-
-Create sizes such as a box of 4, 6 or 12, each with its own discount or price. The builder shows the matching number of slots and keeps the checkout button locked until the box is full. A box with only one size skips the size step.
-
-**Great for:** gift boxes, hampers, sampler sets, anything with a defined container. Pairs well with the [step-by-step flow](step-by-step-flow.md).
-{% endtab %}
-
-{% tab title="X for $Y deal" %}
-**A set number of products for one price.** *(Called "Bundle price" before 2.1.)*
-
-Choose **Items in the bundle** and a **Bundle price**. Shoppers pick any eligible products and pay that one price.
-
-> *Pick any 3 for $18*
-
-**Great for:** "pick any 3" shirt bundles, product sets, introductory offers.
-{% endtab %}
-{% endtabs %}
-
-## You choose for them
-
-{% tabs %}
-{% tab title="Product bundle" %}
-**New in 2.1. A ready-made set. Taking the whole set saves most.**
-
-You choose the products and mark which ones are required. Shoppers can switch optional items off, and get the full-set discount when they keep everything.
-
-> *Full set = 15% off*
-
-**Great for:** routines, starter kits, curated gift sets.
-
-[Product bundle guide →](product-bundle.md)
-{% endtab %}
-
-{% tab title="Frequently bought together" %}
-**New in 2.1. Extra items shoppers tick under Add to cart.**
-
-A compact block on product pages. Suggestions come from your cross-sells and upsells, or you pick them. Every extra item raises the discount.
-
-> *Add 2 more, save 10%*
-
-**Great for:** accessories, refills, the obvious "goes with" add-on.
-
-[Frequently bought together guide →](frequently-bought-together.md)
-{% endtab %}
-
-{% tab title="Product finder quiz" %}
-**New in 2.1. A few questions, then a set picked for each shopper.**
-
-Each answer points to categories, tags, attributes or a price range. Shoppers get a recommended set and a discount for taking all of it.
-
-> *3 questions, 1 set*
-
-**Great for:** gift finders, skincare and coffee matchers, large catalogues.
-
-[Product finder quiz guide →](product-finder-quiz.md)
-{% endtab %}
-{% endtabs %}
-
-## Which should I use?
+## Which one should I use?
 
 | If you want to… | Use |
 | --- | --- |
-| Encourage bigger baskets with rising rewards | **Buy more, save more** |
-| Sell a defined container with set capacity | **Build a box** |
-| Advertise one simple price for N items | **X for $Y deal** |
-| Sell a set you've curated, with a reward for taking it all | **Product bundle** |
-| Add more to the cart right from the product page | **Frequently bought together** |
-| Help undecided shoppers find the right products | **Product finder quiz** |
+| Reward shoppers for every extra item | [**Buy more, save more**](buy-more-save-more.md) |
+| Sell boxes in fixed sizes, such as 4, 6 or 12 | [**Build a box**](build-a-box.md) |
+| Make sure every set has one of each kind | [**Pick from each group**](pick-from-each-group.md) |
+| Advertise one simple price, such as any 3 for $45 | [**X for $Y deal**](x-for-y-deal.md) |
+| Sell a set you put together yourself | [**Product bundle**](product-bundle.md) |
+| Add more to the order on the product page | [**Frequently bought together**](frequently-bought-together.md) |
+| Help shoppers who don't know what to choose | [**Product finder quiz**](product-finder-quiz.md) |
 
-{% hint style="info" %}
-Not sure? Start with **Buy more, save more**. It is the most forgiving, and the live progress bar nudges shoppers to add one more item.
-{% endhint %}
+## Shoppers fill it themselves
 
-## Where each type appears
+### Buy more, save more
 
-| Type | Shown on | Editor steps |
-| --- | --- | --- |
-| Buy more, save more | A page | Products → Discount → Look → Publish |
-| Build a box | A page | Products → Box sizes → Look → Publish |
-| X for $Y deal | A page | Products → Bundle price → Look → Publish |
-| Product bundle | A page | The set → Set discount → Look → Publish |
-| Frequently bought together | Product pages | Suggestions → Discount → Look → Publish |
-| Product finder quiz | A page | Questions → Result → Look → Publish |
+The more they add, the more they save. *4 items save 10%, 6 items save 15%.*
 
-{% content-ref url="discounts-and-rules.md" %}
-[discounts-and-rules.md](discounts-and-rules.md)
+<figure><img src="../.gitbook/assets/v3.0/shop-tiered.webp" alt="A Buy more, save more box with the steps 5, 10 and 15 percent off"><figcaption><p>The steps are at the top. The box shows what the next one takes.</p></figcaption></figure>
+
+**Great for** snacks, coffee, cosmetics and any product people buy more than one of. [Set it up →](buy-more-save-more.md)
+
+### Build a box
+
+Shoppers pick a size and fill every place. *A box of 4, 6 or 8.*
+
+<figure><img src="../.gitbook/assets/v3.0/shop-gift-items.webp" alt="Build a gift box: a full 3-pack with a candle, cookies and tea, and a Next: Gift note button"><figcaption><p>A full 3-pack in the Gift tray template, built step by step.</p></figcaption></figure>
+
+**Great for** gift boxes, hampers, samplers and anything that ships in a real box. [Set it up →](build-a-box.md)
+
+### Pick from each group
+
+Shoppers take a set number from each group. *2 face, 1 bath, 1 home: the set saves 20%.*
+
+<figure><img src="../.gitbook/assets/v3.0/shop-groups.webp" alt="A care package with the groups Coffee and tea, Sweets and Self-care"><figcaption><p>One thing to sip, two sweets and something calming.</p></figcaption></figure>
+
+**Great for** routines, outfits, meal kits and care packages. [Set it up →](pick-from-each-group.md)
+
+### X for $Y deal
+
+A set number of items for one price. *Any 3 items for one price.*
+
+<figure><img src="../.gitbook/assets/v3.0/shop-bundle.webp" alt="Any 3 treats for $45, with three items picked and a saving of $18.00"><figcaption><p>Any three products, one price.</p></figcaption></figure>
+
+**Great for** shirts, books, candles and simple promotions. [Set it up →](x-for-y-deal.md)
+
+## You choose for them
+
+### Product bundle
+
+A ready set that costs less together.
+
+<figure><img src="../.gitbook/assets/v3.0/shop-curated.webp" alt="The self-care ritual set: five products with a tick beside each, and 15 percent off the full set"><figcaption><p>Shoppers can leave items out, and save when they keep all of them.</p></figcaption></figure>
+
+**Great for** starter kits, routines and gift sets. [Set it up →](product-bundle.md)
+
+### Frequently bought together
+
+Small add-ons on the product page.
+
+<figure><img src="../.gitbook/assets/v3.0/shop-fbt.webp" alt="The Espresso Roast product page with a Frequently bought together block under Add to cart"><figcaption><p>The add-ons sit right under Add to cart.</p></figcaption></figure>
+
+**Great for** accessories, refills and everything that "goes with". [Set it up →](frequently-bought-together.md)
+
+### Product finder quiz
+
+A few questions, then the right products.
+
+<figure><img src="../.gitbook/assets/v3.0/shop-quiz-result.webp" alt="The result of a quiz: Picked for you, with three products and Add all 3 to cart"><figcaption><p>Three answers, one set, one button.</p></figcaption></figure>
+
+**Great for** gift finders, skin care, coffee and large catalogues. [Set it up →](product-finder-quiz.md)
+
+## Compare them
+
+| Type | Where it shows | Steps in the editor | Page designs |
+| --- | --- | --- | --- |
+| Buy more, save more | On a page | Products, Deal, Extras, Look, Publish | Gift studio, Crate, Market |
+| Build a box | On a page | Products, Deal, Extras, Look, Publish | Cocoa, Gift studio, Crate |
+| Pick from each group | On a page | Products, Deal, Extras, Look, Publish | Routine, Lookbook |
+| X for $Y deal | On a page | Products, Deal, Extras, Look, Publish | Roastery, Crate, Atelier |
+| Product bundle | On a page | Products, Deal, Extras, Look, Publish | None |
+| Frequently bought together | On product pages | Add-ons, Deal, Look, Publish | None |
+| Product finder quiz | On a page | Questions, Result, Look, Publish | None |
+
+## Can I change the type later?
+
+Yes, between Buy more save more, Build a box, X for $Y deal and Product bundle. Open the **⋮** menu in the editor and choose **Change the type**. See [Change the type](campaign-editor.md#change-the-type).
+
+## Or start with a page design
+
+The eighth card, **Start with a page design**, gives you a finished page around the box.
+
+{% content-ref url="page-designs.md" %}
+[page-designs.md](page-designs.md)
 {% endcontent-ref %}
 
 <!-- cta -->

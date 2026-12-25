@@ -1,46 +1,79 @@
 ---
-description: Offer gift wrap and a personal message with any box.
+description: Gift wrap, a card with a personal message, names, and a packing slip without prices.
 ---
 
 # Gift boxes
 
-Any box can become a gift box. On the editor's second step (**Discount**, **Box sizes** or **Bundle price**), open **Extras** to add the gift options.
+Any box can be a present. You decide what to offer on the **Extras** step, shoppers fill it in, and everything they wrote is on the order.
 
-| Option | What it does |
+<figure><img src="../.gitbook/assets/v3.0/shop-gift-note.webp" alt="The Gift note step: To Mia, From Sam, a message and gift wrap"><figcaption><p>To Mia, from Sam: the gift note in a step-by-step box.</p></figcaption></figure>
+
+## Set it up
+
+<figure><img src="../.gitbook/assets/v3.0/extras-gift.webp" alt="The Extras step with Gift wrap and Gift message switched on"><figcaption><p>Open a line to set the price or choose what to ask.</p></figcaption></figure>
+
+{% stepper %}
+{% step %}
+### Offer gift wrap
+
+Switch on **Gift wrap** and set the **Price of gift wrap**. Use `0` for free wrapping.
+{% endstep %}
+
+{% step %}
+### Let them write a card
+
+Switch on **Gift message**. Then decide:
+
+* **Ask who it is to and from**: shoppers add both names to the card.
+* **Offer a packing slip without prices**: shoppers can tick *Hide prices on the packing slip*.
+{% endstep %}
+
+{% step %}
+### Choose one page or step by step
+
+On **Look**, open **Shopping flow**. With **Step by step**, the gift note gets a screen of its own. That is the calmest way to buy a present. See [Step-by-step flow](step-by-step-flow.md).
+{% endstep %}
+{% endstepper %}
+
+{% hint style="info" %}
+**Does your campaign still have the old look?** Then names and the slip without prices need the **Step by step** flow. In the new look they work on one page too.
+{% endhint %}
+
+## What you see on the order
+
+| Line on the order | Example |
 | --- | --- |
-| **Gift message** | A text box under the box summary, printed on the packing slip. |
-| **Ask who it's to and from** | *New in 2.1.* Shoppers add **To** and **From** names to the card. Needs the step-by-step flow. |
-| **Offer a packing slip without prices** | *New in 2.1.* Shoppers can tick **Hide prices on the packing slip**. You see the request on the order. Needs the step-by-step flow. |
-| **Gift wrap** | An optional paid add-on shoppers tick at the builder. Set the fee under **Gift wrap fee**. |
+| **Gift to** and **Gift from** | Mia, Sam |
+| **Gift message** | Happy birthday! Put the kettle on. |
+| **Packing slip** | Prices hidden |
 
-<figure><img src="../.gitbook/assets/v2.1/gift-note-settings.webp" alt="The Extras panel with the four gift options turned on"><figcaption><p>The Extras panel. The To and From and no-prices options appear when the Shopping flow is Step by step.</p></figcaption></figure>
+Gift details go in **your** new-order email only, never in the customer's. You can switch that off with **Send me the gift message** in [Settings](../reference/settings.md).
 
-## A guided gift experience
+{% hint style="warning" %}
+**ProductBoxes does not print packing slips.** It marks the order, so you, or the tool you print with, know to leave the prices out.
+{% endhint %}
 
-For the best gift box, set **Look → Shopping flow** to **Step by step**. Shoppers then pick a size, fill the box, write the note and review it on four short screens. The note step shows a live preview of the card.
+### Where do I see the gift wrap?
 
-<figure><img src="../.gitbook/assets/v2.1/steps-3-note.webp" alt="The Gift note step with To, From and a message, beside a card that reads Dear Maya ... With love, Sam"><figcaption><p>The Gift note step in the step-by-step flow.</p></figcaption></figure>
+Shoppers see **Gift wrap** with its price in the cart and at checkout. On the order it has no line of its own: the price is part of the total of the box. Two ways to spot it at a glance:
+
+* Choose **Every item** under **How a box looks in the cart** in [Settings](../reference/settings.md). Each item then has its own price, and the line of the box shows only the price of the gift wrap.
+* Add a line to the order with a few lines of code. See [Show the gift wrap on the order](../reference/developers.md#show-the-gift-wrap-on-the-order). This works for free wrapping, too.
+
+## Add a free gift
+
+A free product from a number of items goes well with a gift box. See [Free gift](extras.md#free-gift).
+
+## Three recipes that work
+
+| Offer | Type | Look | Extras |
+| --- | --- | --- | --- |
+| **Classic hamper** | Build a box | Gift tray, step by step | Gift wrap, message, names |
+| **Care package** | Pick from each group | Tabs | Message, names |
+| **Gift page for the holidays** | Buy more, save more or Build a box | The [Gift studio](page-designs.md) page design | Gift wrap, message, slip without prices |
 
 {% content-ref url="step-by-step-flow.md" %}
 [step-by-step-flow.md](step-by-step-flow.md)
-{% endcontent-ref %}
-
-## Where the message goes
-
-* It is stored with the **WooCommerce order item**, together with the **To** and **From** names and the no-prices request, when shoppers use them.
-* You see it in your **new-order email** only, never in the customer's. This is controlled by **Include the gift note** in [Settings](../reference/settings.md).
-* It is included in WordPress **personal data export and erasure** tools.
-
-## Free gift product
-
-You can also add a **free gift**: a product at no charge once the box reaches a set number of items. It goes in the cart with the box.
-
-{% hint style="success" %}
-Pair the **Gift tray** template with a **Build a box** campaign and the **Step by step** flow for a classic hamper experience.
-{% endhint %}
-
-{% content-ref url="cart-checkout-orders.md" %}
-[cart-checkout-orders.md](cart-checkout-orders.md)
 {% endcontent-ref %}
 
 <!-- cta -->

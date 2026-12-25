@@ -4,71 +4,63 @@ description: Sell a ready-made set of products you choose, and reward shoppers w
 
 # Product bundle
 
-A **Product bundle** is a set you put together, like a skincare routine or a coffee starter kit. Shoppers see every item in the set, can switch off the ones they don't want, and get the best price when they keep the full set.
+A **Product bundle** is a set you put together, such as a skin care routine or a coffee starter kit. Shoppers see every item, can leave some out, and get the best price when they keep the full set.
+
+<figure><img src="../.gitbook/assets/v3.0/shop-curated.webp" alt="The self-care ritual set with five products. The serum is always in the set, the other four can be unticked"><figcaption><p>What shoppers see: the whole set, a tick on each item, and what the full set saves.</p></figcaption></figure>
 
 {% hint style="info" %}
-**New in 2.1.** Use a Product bundle when *you* decide what goes together. If shoppers should pick their own items, use [Buy more, save more](campaign-types.md) or [Build a box](campaign-types.md) instead.
+Use this type when **you** decide what goes together. If shoppers should choose, try [Buy more, save more](buy-more-save-more.md) or [Pick from each group](pick-from-each-group.md).
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/v2.1/curated-storefront.webp" alt="A Product bundle called The self-care ritual set, with five items and a switch on each"><figcaption><p>What shoppers see: the full set, a switch on each optional item, and the set price.</p></figcaption></figure>
-
-## Set up a product bundle
+## Set it up
 
 {% stepper %}
 {% step %}
-### Create the box
+### Start
 
-Go to **ProductBoxes → Boxes**, click **Create box**, give it a name and choose **Product bundle**. Then click **Create and pick products**.
+Go to **ProductBoxes → Campaigns → Create campaign**. Under **Product bundle**, click **Start**.
 {% endstep %}
 
 {% step %}
-### Build the set
+### Put the set together
 
-On **The set**, tick the products that belong in the set. Open the **Picked** tab to put them in the order shoppers see them.
+Under **What is in the set?** search for a product and add it. A set has at least two. Drag them into the order shoppers should see.
 
-Mark any product shoppers can't remove as **Required**. Required items show a lock instead of a switch.
+Switch on **Must stay** for a product shoppers can't leave out. They read **Always in the set** beside it.
 
-<figure><img src="../.gitbook/assets/v2.1/curated-editor-set.webp" alt="The editor on The set step, with the product list on the right and the live preview on the left"><figcaption><p>Pick the products on the right. The preview on the left updates as you go.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/curated-products.webp" alt="The Products step with five products in the set, each with a Must stay switch. It is on for Amber Face Serum"><figcaption><p>The serum must stay. The other four are up to the shopper.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
 ### Reward the full set
 
-On **Set discount**, choose how the full set is priced:
+Choose **Small**, **Standard** or **Big** (5%, 10% or 15%), or type your own. Under **Kind of discount** you can switch to **Amount off** or **Set price**.
 
-| Discount type | Example | Shoppers see |
-| --- | --- | --- |
-| **Percent** | `15` | 15% off the set |
-| **Amount off** | `10` | $10 off the set |
-| **Set price** | `79` | The whole set for $79 |
-
-Shoppers get the discount **only when they keep every item**. If they switch an item off, they pay the normal price for the rest.
-
-<figure><img src="../.gitbook/assets/v2.1/curated-editor-discount.webp" alt="The Set discount step with Percent selected and 15 entered"><figcaption><p>Shoppers see: 15% off. The hint under the field shows exactly what they will read.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/deal-curated.webp" alt="The Deal step with 15 percent for the full set: worth $104.00, shoppers pay $88.40 and save $15.60"><figcaption><p>The table compares the full set with only what must stay.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Choose a look and publish
+### Extras, look and publish
 
-Pick a template on **Look**, then **Publish** to a new page, an existing page, or place it yourself with the block or shortcode. See [Publish a box](publishing.md).
+Add a [gift message](gift-boxes.md) or another [extra](extras.md), choose a [look](design-and-templates.md) and [publish](publishing.md).
 {% endstep %}
 {% endstepper %}
 
-## What shoppers can do
+## Good to know
 
-* **Switch items off.** Optional items have a switch. The set total updates straight away.
-* **See what is required.** Required items carry a **Required** badge and a locked switch.
-* **Add the set to cart** in one click. It goes in the cart as one box.
+* **The saving is for the full set.** Shoppers who leave an item out pay the normal price for the rest. They read *Take the full set to save 15%*.
+* **Let shoppers choose a size or colour.** Add several versions of the same product, and they pick between them.
+* **It goes in the cart in one click**, with the button **Add the set to cart**.
 
 {% hint style="warning" %}
-**Keep every item in stock.** If an item in the set is out of stock, shoppers see *"The full set isn't available right now"* and can't get the full-set price. Check stock, or swap the item, before a promotion.
+**Keep every item in stock.** When one is sold out, shoppers read *The full set isn’t available right now* and can't get the price of the full set. Check your stock before a promotion.
 {% endhint %}
 
 ## Tips
 
-* Three to six items is the sweet spot. Enough to feel generous, short enough to scan.
-* Mark your hero product as **Required** so the set always makes sense.
-* Lead with the saving in the headline, for example *"Keep the whole set to save 15%"*.
+* Three to six items works best: enough to feel generous, short enough to scan.
+* Use **Must stay** for your hero product, so the set always makes sense.
+* Lead with the saving in the title or intro, such as *"Keep the whole set to save 15%"*.
 
 {% content-ref url="campaign-types.md" %}
 [campaign-types.md](campaign-types.md)

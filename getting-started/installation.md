@@ -8,12 +8,12 @@ description: Install and activate ProductBoxes in under a minute.
 
 | Requirement | Minimum |
 | --- | --- |
-| WordPress | 6.6 |
+| WordPress | 6.6 (tested up to 7.2) |
 | WooCommerce | 9.0 (tested up to 11.2) |
 | PHP | 7.4 |
 
 {% hint style="warning" %}
-WooCommerce must be installed and active first. ProductBoxes declares it as a required plugin, so WordPress will prompt you if it is missing.
+**WooCommerce comes first.** ProductBoxes needs WooCommerce to be installed and active. WordPress tells you if it is missing.
 {% endhint %}
 
 ## Install
@@ -42,7 +42,7 @@ Click **Install Now**, then **Activate**.
 {% step %}
 ### Open ProductBoxes
 
-A new **ProductBoxes** item appears in the admin menu, right below WooCommerce Products.
+**ProductBoxes** is now in your admin menu.
 {% endstep %}
 {% endstepper %}
 {% endtab %}
@@ -54,17 +54,25 @@ A new **ProductBoxes** item appears in the admin menu, right below WooCommerce P
 {% endtab %}
 
 {% tab title="Manual (FTP)" %}
-Upload the `productboxes-mix-and-match-box-builder` folder to `/wp-content/plugins/`, then activate it from the **Plugins** screen.
+1. Unzip the plugin on your computer.
+2. Upload the `productboxes-mix-and-match-box-builder` folder to `/wp-content/plugins/`.
+3. Activate it on the **Plugins** screen.
 {% endtab %}
 {% endtabs %}
 
-## Upgrading from 1.x
+## Check that it worked
 
-Updating to 2.0 is safe. Your existing campaigns, boxes, settings, orders and analytics are preserved through versioned migrations. Existing shortcodes, blocks and hooks keep working.
+Open **ProductBoxes** in the admin menu. On a new shop you see **Create your first campaign**.
 
-{% hint style="success" %}
-After updating, open **ProductBoxes → Boxes**. Your campaigns are already there, now with the new three-step editor and ten templates.
+<figure><img src="../.gitbook/assets/v3.0/campaigns-first.webp" alt="The first screen: Create your first campaign, with a Create campaign button and an Import from a file link"><figcaption><p>The first screen on a new shop. From here you create a campaign or import one from a file.</p></figcaption></figure>
+
+{% hint style="info" %}
+**No products yet?** Add a few to WooCommerce first, each with a price. ProductBoxes builds every campaign from the products in your shop.
 {% endhint %}
+
+## Which version do I have?
+
+Go to **Plugins → Installed Plugins** and look under ProductBoxes. These guides describe **3.0**. If you have 2.x, read [Update from 2.x to 3.0](update-to-3.md).
 
 ## Next step
 

@@ -1,42 +1,66 @@
 ---
-description: WooCommerce, WooPayments, HPOS and theme compatibility.
+description: Versions, themes, plugins, currencies and builders that ProductBoxes works with.
 ---
 
 # Compatibility
 
-| Area | Status |
+## Versions
+
+| | Needed | Tested up to |
+| --- | --- | --- |
+| **WordPress** | 6.6 | 7.2 |
+| **WooCommerce** | 9.0 | 11.2 |
+| **PHP** | 7.4 | – |
+
+## WooCommerce
+
+| Feature | Supported |
 | --- | --- |
-| **WooCommerce** | 9.0 or later, tested up to 11.2 |
-| **Cart and Checkout** | Classic and block-based |
-| **HPOS** | Supported (High-Performance Order Storage) |
-| **Currency switchers** | **WooPayments Multi-Currency**, **CURCY** and **FOX (WOOCS)**. Campaign amounts and product prices convert correctly. |
-| **Themes** | Works with WordPress themes in general, with added compatibility for the themes listed below |
-| **Editors** | Gutenberg block, shortcode, Divi Builder and Bricks |
-
-## Themes with added compatibility
-
-Astra · BestWebExpert · Blocksy · Bricks · Divi · Elastra · Extendable · Flatsome · Inspiro · Twenty Ten · Twenty Sixteen · Twenty Twenty-One · WoodMart
-
-## Plugins with added compatibility
-
-| Area | Plugins |
-| --- | --- |
-| **Cache and speed** | WP Rocket, LiteSpeed Cache, W3 Total Cache, SiteGround Optimizer, Autoptimize, Cloudflare |
-| **Discounts and pricing** | Advanced Dynamic Pricing, Discount Rules for WooCommerce, Smart Coupons, Min/Max Quantity |
-| **Wholesale and B2B** | Wholesale Prices, B2BKing |
-| **Cart and checkout** | CartFlows, FunnelKit Cart, Side Cart (XootiX), Cart Abandonment Recovery |
-| **Products** | PPOM (product add-ons) |
-| **Orders and email** | YayMail, Order Status Control, ShipStation |
-
-Each of these has a dedicated compatibility module in ProductBoxes, so boxes price, cache and load correctly alongside them.
+| **Cart and Checkout** | The blocks and the classic pages |
+| **High-Performance Order Storage (HPOS)** | Yes |
+| **Stock, taxes and shipping classes** | Yes |
+| **Virtual and downloadable products** | Yes |
+| **WooCommerce Subscriptions** | Yes. See [Subscription boxes](../guides/subscription-boxes.md). |
 
 ## Themes
 
-The live preview renders the box inside your **active theme**, so you see real colours, fonts and spacing. With **Match my site** on, the box inherits your theme's colours, fonts and button shape.
+ProductBoxes works with WordPress themes in general. For these it has extra care built in:
 
-{% hint style="info" %}
-Using a theme not listed? It should work. If something looks off, add **Custom CSS** on the Design step and let us know in the support forum.
+Astra · BestWebExpert · Blocksy · Bricks · Divi · Elastra · Extendable · Flatsome · Inspiro · Kadence · OceanWP · Twenty Ten · Twenty Twelve · Twenty Fourteen · Twenty Fifteen · Twenty Sixteen · Twenty Nineteen · Twenty Twenty · Twenty Twenty-One · WoodMart
+
+{% hint style="success" %}
+**See it before your shoppers do.** The preview in the editor uses your own theme, on desktop, tablet and phone.
 {% endhint %}
+
+## Page builders
+
+The WordPress editor has its own block. In Divi, Bricks and other builders, use the [shortcode](shortcode-and-block.md).
+
+## Plugins
+
+These have been given special care, so that prices, caches and emails work together:
+
+| Area | Plugins |
+| --- | --- |
+| **Languages** | WPML, Polylang |
+| **Currencies** | WooPayments Multi-Currency, CURCY, FOX (WOOCS) |
+| **Cache and speed** | WP Rocket, LiteSpeed Cache, W3 Total Cache, SiteGround Optimizer, Autoptimize, Cloudflare |
+| **Discounts and prices** | Advanced Dynamic Pricing, Discount Rules for WooCommerce, Smart Coupons, Min/Max Quantity |
+| **Wholesale** | Wholesale Prices, B2BKing |
+| **Cart and checkout** | CartFlows, FunnelKit Cart, Side Cart (XootiX), Cart Abandonment Recovery |
+| **Product options** | PPOM |
+| **Orders and email** | YayMail, Order Status Control, ShipStation |
+| **Security** | All-In-One Security, Disable REST API |
+
+## Currencies
+
+Prices are converted once, at the rate of your shopper. Other currency switchers than the three above have not been tested.
+
+## Something looks wrong?
+
+{% content-ref url="../troubleshooting.md" %}
+[troubleshooting.md](../troubleshooting.md)
+{% endcontent-ref %}
 
 <!-- cta -->
 ---

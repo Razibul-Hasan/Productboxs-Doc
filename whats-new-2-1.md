@@ -4,7 +4,11 @@ description: Three new campaign types, a step-by-step gift box flow, To and From
 
 # What's new in 2.1
 
-ProductBoxes 2.1 is the biggest update since the 2.0 redesign. You now have **six campaign types** instead of three, gift boxes can be built **one step at a time**, and deleted boxes go to a **trash** you can restore from.
+{% hint style="info" %}
+**This page is about an older version.** In 3.0 some screens and buttons have other names, such as **Campaigns** instead of Boxes, and **Create campaign** instead of Create box. See [What's new in 3.0](whats-new-3-0.md) and [what moved](whats-new-3-0.md#what-moved-and-what-is-it-called-now).
+{% endhint %}
+
+ProductBoxes 2.1 was the biggest update since the 2.0 redesign. It brought **six campaign types** instead of three, gift boxes that shoppers build **one step at a time**, and a **trash** you can restore deleted boxes from.
 
 {% hint style="success" %}
 **Safe to update.** 2.1 makes no data changes. Your existing boxes, orders, analytics, blocks and shortcodes keep working exactly as before.

@@ -1,104 +1,101 @@
 ---
-description: Ask shoppers a few questions, then recommend a set of products picked for them.
+description: Ask shoppers a few questions, then show a set of products picked for them.
 ---
 
 # Product finder quiz
 
-A **Product finder quiz** asks shoppers a few quick questions, one at a time, and then shows a set of products chosen from their answers. Taking the whole set earns a discount. It works well for gifts, skincare, coffee and any catalogue where shoppers ask *"which one is right for me?"*
+A **Product finder quiz** asks one question at a time and then shows products that match the answers. Shoppers save when they take all of them. It is made for the question every shop hears: *"Which one is right for me?"*
 
 {% hint style="info" %}
-**New in 2.1.** No product feeds or AI services are involved. Your answers map to your own categories, tags, attributes and prices, and everything runs on your store.
+**No AI and no outside service.** Each answer points to your own categories, tags, options and prices. Everything runs in your shop, and the same answers always give the same kind of result.
 {% endhint %}
 
-{% columns %}
-{% column width="58%" %}
-<figure><img src="../.gitbook/assets/v2.1/quiz-storefront-question.webp" alt="Quiz question Who is the gift for? with four answer cards"><figcaption><p>One question at a time, with progress at the top.</p></figcaption></figure>
-{% endcolumn %}
+<figure><img src="../.gitbook/assets/v3.0/shop-quiz-question.webp" alt="Question 1 of 3: Who is the gift for? with four answers"><figcaption><p>One question, a few answers, and the progress on top.</p></figcaption></figure>
 
-{% column width="42%" %}
-<figure><img src="../.gitbook/assets/v2.1/quiz-mobile.webp" alt="The same quiz on a phone, with answers stacked"><figcaption><p>On phones, answers stack into big tap targets.</p></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
-
-## Build a quiz
+## Set it up
 
 {% stepper %}
 {% step %}
-### Create the box
+### Start
 
-Go to **ProductBoxes → Boxes**, click **Create box**, and choose **Product finder quiz**.
+Go to **ProductBoxes → Campaigns → Create campaign**. Under **Product finder quiz**, click **Start**.
 {% endstep %}
 
 {% step %}
 ### Write your questions
 
-On **Questions**, add **two to four** questions. Each question needs a title and at least two answers. For each answer you can set:
+Under **What do you want to ask?** type a question and its answers. A quiz has up to five questions, each with two to six answers.
+
+<figure><img src="../.gitbook/assets/v3.0/quiz-questions.webp" alt="The Questions step with the question Who is the gift for? and four answers, each with what it adds"><figcaption><p>Under each answer you read what it adds, such as Adds Coffee &amp; tea.</p></figcaption></figure>
+{% endstep %}
+
+{% step %}
+### Say what each answer adds
+
+Open an answer with the arrow beside it.
 
 | Field | What it does |
 | --- | --- |
-| **Label** | The words on the answer card, for example *A coffee lover*. |
-| **Image** | Optional. Turns the answer into a picture card. |
-| **Shows** | The categories, tags or attributes this answer points to, for example *Coffee & tea*. |
-| **Price range** | Optional **From** and **To** prices, for a budget question. |
+| **Adds products from** | Your categories, tags or options. A product needs just one of them. |
+| **Price from** and **Price to** | For a question about the budget. |
+| **Choose picture** | Turns the answer into a card with a picture. |
 
-Use the arrows to reorder questions and answers.
+<figure><img src="../.gitbook/assets/v3.0/quiz-answer.webp" alt="The answer A coffee lover is open, and adds products from Coffee and tea"><figcaption><p>A coffee lover gets products from Coffee &amp; tea.</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/v2.1/quiz-editor-questions.webp" alt="The Questions step with question 1 and its answers, each showing the category it points to"><figcaption><p>Each answer shows what it points to, for example Shows: Coffee &amp; tea.</p></figcaption></figure>
+**Line under each question** at the bottom is a short text shoppers read below every question.
 {% endstep %}
 
 {% step %}
 ### Shape the result
 
-On **Result**, choose what shoppers get at the end.
-
 | Setting | What it does |
 | --- | --- |
-| **Products in the result** | How many products are in the recommended set (1 to 6). |
-| **Discount type** | **Percent** or **Amount off**. |
-| **Taking the full set saves** | The discount shoppers get when they take every product in the result. |
-| **Intro line** | Shown under each question. Leave empty for the standard line. |
-| **Fallback products** | Used to fill gaps so the result is never empty. |
-| **Fixed results** | Optional. For one exact set of answers, pick the products yourself. |
+| **The result shows** | How many products shoppers get: 1 to 6. |
+| **Taking all of them saves** | The saving for the whole set. Choose 5%, 10% or 15%, or type your own percentage or amount. |
+| **My own result for some answers** | For one exact set of answers, pick the products yourself. |
+| **Products to fill up with** | Shown when too few products match. |
+| **Allow coupons** | Off by default. |
 
-<figure><img src="../.gitbook/assets/v2.1/quiz-editor-result.webp" alt="The Result step with Products in the result set to 3 and a 10 percent full-set saving"><figcaption><p>Shoppers see: 10% off, when they take the whole set.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/quiz-result.webp" alt="The Result step: 3 products, 10 percent off, and a table with what one product and all three cost"><figcaption><p>The prices are for a shopper who picks the first answer each time.</p></figcaption></figure>
 {% endstep %}
 
 {% step %}
-### Choose a look and publish
+### Look and publish
 
-Pick a template on **Look**, then **Publish**. The quiz goes on a page like any other box.
+Choose a [look](design-and-templates.md) and [publish](publishing.md). **Split screen**, as in these pictures, suits a quiz well.
 {% endstep %}
 {% endstepper %}
 
-## What shoppers see at the end
+## What shoppers get
 
-<figure><img src="../.gitbook/assets/v2.1/quiz-storefront-result.webp" alt="The quiz result Picked for you with three products, the chosen answers with Change links, and Add all 3 to cart"><figcaption><p>The result shows the answers that picked it, so shoppers can change one without starting over.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/shop-quiz-result.webp" alt="Picked for you: a candle, a mug and a tea, all in the set, with the three answers above them and Add all 3 to cart below"><figcaption><p>The answers stay in sight. Shoppers can change one without starting over.</p></figcaption></figure>
 
-* **Picked for you**: the recommended products, each ticked **In your set**.
-* **Their answers**, each with a **Change** link, plus **Retake the quiz**.
-* The saving for taking the whole set, the old and new totals, and **Add all 3 to cart**.
+* **Picked for you**, with each product ticked **In your set**.
+* Their answers, each with **Change**, and a link to **Retake the quiz**.
+* The saving for taking all of them, and one button for the whole set.
+
+The answers are shown in the cart and saved with the order, so you know why someone bought what they bought.
 
 ## How products are picked
 
-1. If the answers match a **fixed result** exactly, those products are shown.
-2. Otherwise, products that match **every** answer come first, best sellers first.
-3. Next come products that match the most answers.
-4. Any gaps are filled from your **fallback products**, then your best sellers.
-
-Only products that can go in a box are used: published, in stock and purchasable. The same answers always give the same result, so shoppers and your team see consistent recommendations.
+1. If the answers have a result of your own, shoppers see exactly those products.
+2. Otherwise, products that fit **every** answer come first, best sellers on top.
+3. If there are too few, products that fit **most** answers follow. They always stay within the price range.
+4. What is still empty is filled from **Products to fill up with**.
 
 {% hint style="success" %}
-**Write questions about the shopper, not the product.** *"Who is the gift for?"* and *"What's your budget?"* convert better than *"Which category do you want?"*
+**Ask about the shopper, not the product.** *"Who is the gift for?"* works better than *"Which category do you want?"*. Two to four questions is plenty.
 {% endhint %}
 
 ## Limits
 
 | | Most allowed |
 | --- | --- |
-| Questions | 5 (2 to 4 work best) |
-| Answers per question | 6 |
+| Questions | 5 |
+| Answers for each question | 6 |
 | Products in the result | 6 |
-| Fallback products | 20 |
+| Results of your own | 20 |
+| Products to fill up with | 20 |
 
 {% content-ref url="campaign-types.md" %}
 [campaign-types.md](campaign-types.md)

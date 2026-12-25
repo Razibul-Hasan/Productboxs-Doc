@@ -1,6 +1,6 @@
 ---
-description: Let shoppers build their own box. Mix and match bundles, tiered discounts and gift boxes for WooCommerce, free.
-cover: .gitbook/assets/cover.svg
+description: Let shoppers build their own box. Mix and match bundles, gift boxes, volume deals and full offer pages for WooCommerce, free.
+cover: .gitbook/assets/v3.0/cover.webp
 coverY: 0
 layout:
   cover:
@@ -20,76 +20,55 @@ layout:
 
 # Welcome to ProductBoxes
 
-**ProductBoxes** turns a static product bundle into a guided, build-your-own-box experience. Shoppers pick products from a grid, watch their discount grow in real time, and add the finished box to the cart in one click.
+**ProductBoxes** turns a static product bundle into something shoppers enjoy filling. They pick products, watch the saving grow, and add the finished box to the cart in one click.
 
-Sell gift boxes, snack boxes, capsule wardrobes, beauty kits, samplers and hampers, with no code and no add-on fees.
+Sell gift boxes, snack boxes, coffee samplers, skin care routines, capsule wardrobes and hampers, with no code and no add-on fees.
 
 {% hint style="info" %}
-**New in 2.1:** Product bundles, Frequently bought together, a Product finder quiz and a step-by-step gift box flow. [See what's new →](whats-new-2-1.md)
+**New in 3.0:** a simpler admin, a five-step editor, eight full page designs and a seventh campaign type. [See what's new →](whats-new-3-0.md)
 {% endhint %}
 
-{% hint style="success" %}
-**100% free.** Every feature is included. No premium tier, no subscription, no account, and no external services. Fonts and scripts are bundled locally.
-{% endhint %}
+<figure><img src=".gitbook/assets/v3.0/shop-tiered.webp" alt="A Coffee and tea box in a shop: product cards on the left, a Your box panel with five items and a total of $62.10 on the right"><figcaption><p>A box in the shop. Five items are in, so the shopper has unlocked 10% off.</p></figcaption></figure>
 
 ## Start here
 
-{% columns %}
-{% column %}
-### 🚀 Quick start
-
-Go from install to a live box in about five minutes.
-
-{% content-ref url="getting-started/quick-start.md" %}
-[quick-start.md](getting-started/quick-start.md)
-{% endcontent-ref %}
-{% endcolumn %}
-
-{% column %}
-### 🎯 Pick a campaign type
-
-Six types: buy more save more, build a box, X for $Y, product bundles, frequently bought together and a product finder quiz.
-
-{% content-ref url="guides/campaign-types.md" %}
-[campaign-types.md](guides/campaign-types.md)
-{% endcontent-ref %}
-{% endcolumn %}
-
-{% column %}
-### 🎨 Make it yours
-
-Ten responsive templates, your colours and fonts, previewed live inside your theme.
-
-{% content-ref url="guides/design-and-templates.md" %}
-[design-and-templates.md](guides/design-and-templates.md)
-{% endcontent-ref %}
-{% endcolumn %}
-{% endcolumns %}
-
-## See it in action
-
-<figure><img src=".gitbook/assets/storefront-spotlight.svg" alt="The Spotlight template showing a gift box being built, with a discount progress bar"><figcaption><p>The Spotlight template: pick products, watch the discount tier climb, add the box to the cart. Shown with a demo gourmet gift store.</p></figcaption></figure>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-cover data-type="files"></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>Quick start</strong></td><td>Go from install to a live campaign in about five minutes.</td><td><a href=".gitbook/assets/v3.0/template-spotlight.webp">template-spotlight.webp</a></td><td><a href="getting-started/quick-start.md">quick-start.md</a></td></tr><tr><td><strong>Pick a campaign type</strong></td><td>Seven kinds of offer, and how to choose the right one.</td><td><a href=".gitbook/assets/v3.0/template-gift-tray.webp">template-gift-tray.webp</a></td><td><a href="guides/campaign-types.md">campaign-types.md</a></td></tr><tr><td><strong>Start with a page design</strong></td><td>Eight complete offer pages, ready to fill with your products.</td><td><a href=".gitbook/assets/v3.0/design-cocoa.webp">design-cocoa.webp</a></td><td><a href="guides/page-designs.md">page-designs.md</a></td></tr></tbody></table>
 
 ## How it works
 
-<figure><img src=".gitbook/assets/quickstart-flow.svg" alt="The four steps: Products, Discounts, Design, Publish"><figcaption><p>Every box is built in the same four steps.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/v3.0/five-steps.svg" alt="The five steps: Products, Deal, Extras, Look and Publish"><figcaption><p>A campaign takes five short steps, with a live preview of your shop beside them.</p></figcaption></figure>
 
-## What shoppers see
+You work in the editor on the left and see your real shop on the right. Nothing is public until you publish.
 
-<figure><img src=".gitbook/assets/shopper-journey.svg" alt="Shopper journey from picking products to a confirmed order"><figcaption><p>From the first tap to a confirmed order.</p></figcaption></figure>
+<figure><img src=".gitbook/assets/v3.0/deal-tiered.webp" alt="The Deal step of the editor, with three discount steps, example prices and a live preview of the shop"><figcaption><p>The Deal step. The example prices come from your own products.</p></figcaption></figure>
 
-## Why stores choose ProductBoxes
+## Seven ways to sell more
+
+| Campaign type | What shoppers do |
+| --- | --- |
+| [**Buy more, save more**](guides/buy-more-save-more.md) | Add items and unlock a bigger discount at each step. |
+| [**Build a box**](guides/build-a-box.md) | Pick a box size, such as 4, 6 or 12, and fill every place. |
+| [**Pick from each group**](guides/pick-from-each-group.md) | Take a set number from each group, such as one tea and two sweets. |
+| [**X for $Y deal**](guides/x-for-y-deal.md) | Pick any 3 items for one price. |
+| [**Product bundle**](guides/product-bundle.md) | Take a ready-made set, and save when they keep all of it. |
+| [**Frequently bought together**](guides/frequently-bought-together.md) | Tick add-ons right on the product page. |
+| [**Product finder quiz**](guides/product-finder-quiz.md) | Answer a few questions and get a set picked for them. |
+
+## Why shops choose ProductBoxes
 
 | | |
 | --- | --- |
-| 📈 **Higher order value** | Tiered discounts and "buy more, save more" milestones encourage bigger carts. |
-| 🎁 **Guided gift boxes** | A step-by-step flow with gift wrap, To and From names and a no-prices packing slip. |
-| 🧭 **Product finder quiz** | A few questions, then a set picked for each shopper. |
-| 🛒 **Product page add-ons** | Frequently bought together under Add to cart, with a growing discount. |
-| 🧩 **Simple and variable** | Mix simple products and individual variations in one box. |
-| 🧰 **Works with WooCommerce** | Classic and block Cart and Checkout, HPOS, and WooPayments, CURCY and FOX currency switchers. |
-| 🔒 **Private by design** | No CDN, no telemetry, no license checks. Analytics stay in your database. |
-| ⚡ **Fast to set up** | A guided editor with a live, theme-aware preview on desktop, tablet and mobile. |
+| 📈 **Bigger orders** | Every item added brings the next saving closer, and shoppers see it happen. |
+| 🎨 **Looks like your shop** | Ten templates, eight page designs, your colours, fonts and words. |
+| 🎁 **Made for gifts** | Gift wrap, a message with To and From names, and a packing slip without prices. |
+| 🧮 **No pricing surprises** | You see what shoppers pay before you publish, worked out with your own products. |
+| 📱 **Right on phones** | A sticky bar keeps the total and the button in reach. |
+| 🌍 **Many languages and currencies** | WPML, Polylang, WooPayments Multi-Currency, CURCY and FOX. |
+| 🔒 **Private by design** | No CDN, no telemetry, no licence checks. Analytics stay in your database. |
+
+{% hint style="success" %}
+**100% free.** Every feature is included. There is no premium version, no subscription, no licence key and no account to create.
+{% endhint %}
 
 ## Requirements
 
@@ -97,29 +76,12 @@ Ten responsive templates, your colours and fonts, previewed live inside your the
 * WooCommerce 9.0 or later
 * PHP 7.4 or later
 
-{% hint style="info" %}
-Not sure about your versions? ProductBoxes checks them on activation and tells you if something needs an update.
-{% endhint %}
+## Which version are these guides for?
 
-## Try the live demos
+These guides describe **ProductBoxes 3.0**. You can see your version under **Plugins → Installed Plugins**.
 
-* [Explore ProductBoxes](https://bestwebexpert.com/productboxes/): the full feature tour
-* [Capsule wardrobe box](https://bestwebexpert.com/capsule-wardrobe-box/): watch the discount grow
-* [Gift box builder](https://bestwebexpert.com/gift-box-builder/): wrap and a gift message
-* [Shirt bundle](https://bestwebexpert.com/shirt-bundle/): pick any 3 for one price
-
-{% content-ref url="demos.md" %}
-[demos.md](demos.md)
-{% endcontent-ref %}
-
-## Get help
-
-* **Live chat support** and **hire an expert**: [bestwebexpert.com](https://bestwebexpert.com/)
-* Support forum: [wordpress.org](https://wordpress.org/support/plugin/productboxes-mix-and-match-box-builder/)
-
-{% content-ref url="support.md" %}
-[support.md](support.md)
-{% endcontent-ref %}
+* On 2.x and ready to move up? Read [Update from 2.x to 3.0](getting-started/update-to-3.md). Your campaigns keep their look, settings and prices.
+* Staying on 2.1 for now? The screens have other names there. [What's new in 2.1](whats-new-2-1.md) shows them.
 
 <!-- cta -->
 ---

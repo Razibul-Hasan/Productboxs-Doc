@@ -1,49 +1,85 @@
 ---
-description: Put your box on a page with the guided publisher, a block or a shortcode.
+description: Put your campaign on a new page, on a page you have, or anywhere with a block or shortcode. Now or on a date.
 ---
 
-# Publish a box
+# Publish your campaign
 
-The **Publish** step checks your box and gets it in front of shoppers.
+The last step asks: **Where should shoppers find it?** They see nothing until you click **Publish**.
 
-## Before you publish
+<figure><img src="../.gitbook/assets/v3.0/publish-draft.webp" alt="The Publish step with three places to choose from, the title and address of the new page, and a summary of the campaign"><figcaption><p>Choose a place, check the summary, publish.</p></figcaption></figure>
 
-If something is missing, the button says **Fix N things before publishing** and points you to each problem. Common ones: no products picked, an incomplete tier, or a missing bundle price.
+## Choose the place
 
-## Where should shoppers find it?
-
-| Option | What happens |
+| Choice | What happens |
 | --- | --- |
-| **Create a new page** | We make the page and add the box. |
-| **Add to a page I have** | Choose a page. The box goes at the top of it. |
-| **I'll place it myself** | Use the block or the shortcode (below). |
+| **A new page** | ProductBoxes makes the page. You choose the title and see the address right away. |
+| **A page I have** | Search for one of your pages. The campaign goes at the top of it. |
+| **I place it myself** | You use the block or a shortcode, wherever you like. |
 
-## Use the block
+[Frequently bought together](frequently-bought-together.md) needs no page. You choose **After Add to cart** or **Before Add to cart** instead.
 
-In the block editor, add **ProductBoxes Box Builder** and choose a box.
+## Check the summary
 
-## Use the shortcode
+**Your campaign** lists each step with what is set. **Change** takes you there. If something is missing, the line says what, with **Fix it** beside it.
 
-Click **Copy shortcode** and paste it anywhere shortcodes work.
+<figure><img src="../.gitbook/assets/v3.0/fix-it.webp" alt="The Publish step with a Fix it link beside Products, because no product is picked yet"><figcaption><p>Fix it opens the right place.</p></figcaption></figure>
+
+## Pick the dates
+
+Open **When it runs** and choose **Pick dates**. The campaign starts and stops by itself, in the time zone of your shop.
+
+<figure><img src="../.gitbook/assets/v3.0/publish-dates.webp" alt="When it runs is open, with a start on December 28, an end on January 4 and a countdown in the last 3 days"><figcaption><p>An offer for one week, with a countdown in the last three days.</p></figcaption></figure>
+
+### Show a countdown
+
+| Your campaign | The countdown |
+| --- | --- |
+| **With an end date** | Shows in the last days before the end. You choose how many, from 1 to 30. |
+| **Without an end date** | Counts down to a date you choose. After that only the timer stops, and the campaign stays on. |
+
+## After you publish
+
+<figure><img src="../.gitbook/assets/v3.0/publish-live.webp" alt="The Publish step of a live campaign, with the link, View it in the shop, Add it to another page and the Live switch"><figcaption><p>The link, a look at the shop, and the switch to turn it off.</p></figcaption></figure>
+
+* **Copy link** for your newsletter or your posts.
+* **View it in the shop** opens the page in a new tab.
+* **Add it to another page** puts the same campaign in one more place.
+* **Live** switches it off and on. Your settings stay.
+
+### Try it before you share it
+
+ProductBoxes suggests three checks before your first sale:
+
+1. Add a box to your cart and check the price.
+2. Look at it on your phone.
+3. Place a test order and look at the order email.
+
+## Change a live campaign
+
+Edit as much as you like. Shoppers see the change when you click **Save**, not before.
+
+## Place it yourself
+
+### With the block
+
+Open a page in the WordPress editor, add the block **ProductBoxes Box Builder** and choose your campaign.
+
+### With a shortcode
+
+Click **Copy shortcode** and paste it on any page, also in Divi, Bricks and other page builders.
 
 ```
 [mmbb_box id="12"]
 ```
 
-{% hint style="info" %}
-See [Shortcode and block](../reference/shortcode-and-block.md) for every attribute.
-{% endhint %}
+All the options are in [Shortcode and block](../reference/shortcode-and-block.md).
 
-## After publishing
+## Hide every campaign at once
 
-The **Published** screen confirms the status and shows where the box lives. A published box shows a **Published** badge in the **Boxes** list.
+Counting stock, or on holiday? Go to [Settings](../reference/settings.md) and switch off **Show campaigns in the shop**. Nothing is deleted. Switch it on again, and everything is back.
 
-## Turn all boxes off at once
-
-Doing a stock count? In **Settings**, switch off **Box builders are on** to hide every box instantly, and switch it back on when you are ready.
-
-{% content-ref url="gift-boxes.md" %}
-[gift-boxes.md](gift-boxes.md)
+{% content-ref url="manage-campaigns.md" %}
+[manage-campaigns.md](manage-campaigns.md)
 {% endcontent-ref %}
 
 <!-- cta -->

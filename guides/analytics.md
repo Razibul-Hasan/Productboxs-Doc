@@ -1,39 +1,75 @@
 ---
-description: See how boxes perform, what shoppers pick and where they drop off.
+description: See what your campaigns earn, where shoppers stop, and which products they pick most.
 ---
 
 # Analytics
 
-Open **ProductBoxes → Analytics** to see how your boxes did in the last **7, 30 or 90 days**.
+**ProductBoxes → Analytics** answers three questions: What do my campaigns earn? Where do shoppers stop? What do they like?
 
-## Key numbers
+<figure><img src="../.gitbook/assets/v3.0/analytics.webp" alt="Analytics from November 25 to December 24: revenue, sold, average sale and discounts given, with a chart by day"><figcaption><p>Thirty days at a glance, compared with the thirty days before.</p></figcaption></figure>
 
-| Metric | Meaning |
+## Choose the days and the campaign
+
+* **Dates:** Today, Last 7 days, Last 30 days, Last 90 days, or **Pick dates**.
+* **Campaign:** all of them, or one.
+
+## The four numbers
+
+| Number | What it tells you |
 | --- | --- |
-| **Revenue from boxes** | Total revenue from orders containing boxes. |
-| **Boxes sold** | Number of boxes ordered. |
-| **Average box value** | Revenue divided by boxes sold. |
-| **Discount given** | Savings passed on to shoppers. |
-| **Builder conversion** | Share of shoppers who opened the builder and bought. |
+| **Revenue** | What your campaigns brought in, compared with the days before |
+| **Sold** | How many boxes and sets were sold |
+| **Average sale** | What one of them is worth, and how many items are in it |
+| **Discounts given** | What your shoppers saved, and how much of the full price that is |
 
-Turn on **Compare to previous period** to see the change for each number.
+The chart shows each of them by day. Point at a day to read its numbers, or use the arrow keys.
 
-## Charts and tables
+## From visit to sale
 
-* **Revenue from boxes, daily** shows trends at a glance.
-* **Shopper journey** follows the funnel: *Opened the builder → Added an item → Reached a discount → Added box to cart*.
-* **Most picked products** shows what goes in boxes most.
-* **Box performance** compares your boxes side by side.
+Five steps show how far shoppers get:
 
-Click **Export CSV** to take the data into a spreadsheet.
+1. **Opened it**
+2. **Added an item**
+3. **Reached a discount**
+4. **Added to cart**
+5. **Bought it**
 
-## Privacy
+Above the list you read where you lose the most, often with an idea. Here are a few more:
 
-Analytics are optional and stay in **your** database. See [Privacy and data](../reference/privacy.md).
+| Most shoppers stop… | Try this |
+| --- | --- |
+| Before they add an item | Offer fewer products, or put your best sellers first. |
+| Before the first discount | Let the first saving start at a lower number. |
+| Before the cart | Check the price on a phone. Is it clear what they save? |
+| In the cart | Look at your shipping costs, and place a test order yourself. |
+
+## Most picked products
+
+What shoppers choose most. Put these at the top of your list, and use one of them as the picture of your campaign.
+
+## Campaigns, side by side
+
+At the bottom you see all campaigns in one table: visitors, started, sold, **Buy rate**, average sale and revenue. The buy rate is the share of visitors who bought. Click a name to see only that campaign.
+
+## The menu
+
+Open the **⋮** menu beside the campaign for:
+
+* **Do not compare**, or **Compare with the days before**
+* **Show the chart as a table**
+* **Export as CSV**, for your spreadsheet
+
+## Your data stays with you
+
+The numbers are kept in your own database, without names and without tracking cookies. You decide how long the details are kept, and you can switch counting off. See [Privacy and data](../reference/privacy.md).
 
 {% hint style="info" %}
-Turn analytics off in **Settings → Data and privacy → Collect box analytics**, or with the `mmbb_track_events` filter.
+**Everything at zero?** Check that **Count visits and sales** is on in [Settings](../reference/settings.md#data). A new campaign needs its first visitor before there is something to show.
 {% endhint %}
+
+{% content-ref url="../reference/settings.md" %}
+[settings.md](../reference/settings.md)
+{% endcontent-ref %}
 
 <!-- cta -->
 ---

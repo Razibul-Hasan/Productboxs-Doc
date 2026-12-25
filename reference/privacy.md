@@ -1,31 +1,41 @@
 ---
-description: What ProductBoxes stores, what it never collects, and how to control it.
+description: What ProductBoxes stores, where, for how long, and what it never collects.
 ---
 
 # Privacy and data
 
 {% hint style="success" %}
-ProductBoxes does **not** connect to external services. No remote fonts, CDNs, telemetry, license checks or external preview services. All assets are bundled locally.
+**Nothing leaves your site.** ProductBoxes uses no outside services: no fonts from elsewhere, no tracking, no licence checks. Everything it needs is in the plugin.
 {% endhint %}
 
-## Analytics
+## What Analytics counts
 
-Optional analytics are stored **only in your WordPress database**.
+When **Count visits and sales** is on, ProductBoxes counts views, picked products, discounts reached, boxes added to the cart and sales. All of it stays in your own database.
 
-* Random session IDs live in browser `sessionStorage`. No tracking cookies are created.
-* Only **daily salted hashes** are stored.
-* No IP addresses or user agents are collected.
-* Raw events are deleted after the retention period (90 days by default).
+| | |
+| --- | --- |
+| **Cookies** | No tracking cookies. A random number in the browser's session storage tells visits apart, and is gone when the tab closes. |
+| **Visitors** | Only a one-way hash that changes every day. No names, no browser details. |
+| **IP addresses** | Never stored. To stop abuse, a one-way hash with a value that changes daily is kept for up to an hour. |
+| **How long** | Details are deleted after 90 days, or the time you choose. After that only the totals of each day stay. |
 
-Turn analytics off in **Settings**, or with the `mmbb_track_events` filter.
+Switch it off in [Settings](settings.md#data), or with the filter `mmbb_track_events`.
+
+## The box a shopper is filling
+
+While shoppers fill a box, their choice is kept in their own browser, so it is still there when they reload the page. It is gone when they close the tab.
 
 ## Gift messages
 
-Gift messages are stored with WooCommerce order items and are supported by the WordPress **personal data export and erasure** tools.
+A gift message is saved with the order in WooCommerce. When someone asks for their data, the WordPress tools for exporting and erasing personal data include it. They follow your WooCommerce setting for removing data from orders.
 
-## Uninstalling
+## Text for your privacy policy
 
-By default, uninstalling keeps your data. Enable **Delete all ProductBoxes data when I uninstall** in Settings to remove boxes, settings and analytics. Orders are never touched.
+ProductBoxes adds a suggested text to **Settings → Privacy → Policy Guide** in WordPress.
+
+## When you remove the plugin
+
+Your campaigns, settings and numbers stay, in case you come back. To remove them too, switch on **Delete everything when I remove the plugin** first. Orders are never touched.
 
 <!-- cta -->
 ---
