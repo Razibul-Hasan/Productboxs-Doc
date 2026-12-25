@@ -113,7 +113,7 @@ Campaigns you already have keep their look, settings and prices.
 
 ## 2.1.0
 
-Three new campaign types and a step-by-step gift box flow. [Read the full release notes →](whats-new-2-1.md)
+Three new campaign types and a step-by-step gift box flow.
 
 **Added**
 
