@@ -37,19 +37,18 @@ You find everything on the order in WooCommerce:
 
 * **Contents**: every item and how many
 * **Box discount**: the saving, in percent and in money
+* **Gift wrap**, with its price or *Free*, if the shopper chose it
 * **Gift to**, **Gift from** and **Gift message**
 * **Packing slip: Prices hidden**, if the shopper asked for it
 * **Your answers**, for a quiz
 * **Free gift**
-
-Gift wrap is part of the price of the box and has no line of its own. See [Where do I see the gift wrap?](gift-boxes.md#where-do-i-see-the-gift-wrap)
 
 ## In emails
 
 | Setting | What it does |
 | --- | --- |
 | **List the items in each box** | Shows the contents in order confirmations and invoices. |
-| **Send me the gift message** | Shows gift details in your new-order email. The customer's email never has them, so a surprise stays a surprise. |
+| **Send me the gift message** | Shows the names, the message and the packing slip in your new-order email. The customer's email never has them, so a surprise stays a surprise. |
 
 ## Stock
 

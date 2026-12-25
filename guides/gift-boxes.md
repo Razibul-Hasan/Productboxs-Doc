@@ -35,30 +35,22 @@ On **Look**, open **Shopping flow**. With **Step by step**, the gift note gets a
 {% endstep %}
 {% endstepper %}
 
-{% hint style="info" %}
-**Does your campaign still have the old look?** Then names and the slip without prices need the **Step by step** flow. In the new look they work on one page too.
-{% endhint %}
-
 ## What you see on the order
 
 | Line on the order | Example |
 | --- | --- |
+| **Gift wrap** | $4.00, or *Free* |
 | **Gift to** and **Gift from** | Mia, Sam |
 | **Gift message** | Happy birthday! Put the kettle on. |
 | **Packing slip** | Prices hidden |
 
-Gift details go in **your** new-order email only, never in the customer's. You can switch that off with **Send me the gift message** in [Settings](../reference/settings.md).
+**Gift wrap** is on the order and in every order email, so whoever packs the box can't miss it. There is no line when the shopper did not choose it.
+
+The names, the message and the packing slip go in **your** new-order email only, never in the customer's. You can switch that off with **Send me the gift message** in [Settings](../reference/settings.md).
 
 {% hint style="warning" %}
 **ProductBoxes does not print packing slips.** It marks the order, so you, or the tool you print with, know to leave the prices out.
 {% endhint %}
-
-### Where do I see the gift wrap?
-
-Shoppers see **Gift wrap** with its price in the cart and at checkout. On the order it has no line of its own: the price is part of the total of the box. Two ways to spot it at a glance:
-
-* Choose **Every item** under **How a box looks in the cart** in [Settings](../reference/settings.md). Each item then has its own price, and the line of the box shows only the price of the gift wrap.
-* Add a line to the order with a few lines of code. See [Show the gift wrap on the order](../reference/developers.md#show-the-gift-wrap-on-the-order). This works for free wrapping, too.
 
 ## Add a free gift
 

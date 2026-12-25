@@ -70,22 +70,6 @@ A field holds up to 40 characters, and two lines can't have the same name. For t
 **Delete everything when I remove the plugin** can't be undone. Leave it off if you only want to remove the plugin for a while.
 {% endhint %}
 
-## Coming from 2.x?
-
-| In 2.x | In 3.0 |
-| --- | --- |
-| Box builders are on | **Show campaigns in the shop** |
-| Main box page | **Main campaign page** |
-| Show a box in the cart as | **How a box looks in the cart** |
-| Shoppers can edit a box from the cart | **Let shoppers edit a box in the cart** |
-| Reduce stock for each item | **Take the items out of stock** |
-| Include the gift note | **Send me the gift message** |
-| Collect box analytics | **Count visits and sales** |
-| Keep detailed analytics for | **Keep the details of visits for** |
-| Delete all ProductBoxes data when I uninstall | **Delete everything when I remove the plugin** |
-
-Your choices from before stay as they were.
-
 <!-- cta -->
 ---
 

@@ -80,8 +80,7 @@ You work in the editor on the left and see your real shop on the right. Nothing 
 
 These guides describe **ProductBoxes 3.0**. You can see your version under **Plugins → Installed Plugins**.
 
-* On 2.x and ready to move up? Read [Update from 2.x to 3.0](getting-started/update-to-3.md). Your campaigns keep their look, settings and prices.
-* Staying on 2.1 for now? The screens have other names there. [What's new in 2.1](whats-new-2-1.md) shows them.
+Is yours older? [Update to 3.0](getting-started/update-to-3.md) first. Your campaigns keep their look, settings and prices.
 
 <!-- cta -->
 ---

@@ -69,10 +69,6 @@ Coupons are off for each campaign at the start. Open the campaign, go to the **D
 * **Frequently bought together** and the **quiz** never have the link.
 * The link needs a published page to open: the page you chose when you published the campaign. If there is none, choose a **Main campaign page** in **Settings**.
 
-## Gift wrap is not on the order
-
-The price of the wrap is part of the total of the box, without a line of its own. There are two ways to [see it at a glance](guides/gift-boxes.md#where-do-i-see-the-gift-wrap).
-
 ## The subscription does not show
 
 Plans need the **WooCommerce Subscriptions** plugin. Until it is active, shoppers can only buy the box once. See [Subscription boxes](guides/subscription-boxes.md).
@@ -80,7 +76,7 @@ Plans need the **WooCommerce Subscriptions** plugin. Until it is active, shopper
 ## It looks different from my shop
 
 * **The colours or fonts don't fit.** Switch on [Match my theme](guides/design-and-templates.md#match-your-theme) in the **Look** step.
-* **An older campaign looks different from a new one.** Campaigns from before 3.0 keep their old look until you choose [Use the new look](guides/design-and-templates.md#campaigns-from-before-3.0).
+* **One campaign looks different from the others.** It may still have its old look. Open its **Look** step and choose [Use the new look](getting-started/update-to-3.md#give-a-campaign-the-new-look).
 * **The preview is right, but the shop is not.** Click **Save**. Changes to a live campaign wait for you. Then clear your cache.
 
 ## Analytics shows only zeros

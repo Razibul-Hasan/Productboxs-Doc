@@ -2,7 +2,6 @@
 
 * [Welcome](README.md)
 * [What's new in 3.0](whats-new-3-0.md)
-* [What's new in 2.1](whats-new-2-1.md)
 * [Live demos](demos.md)
 
 ## Getting started
@@ -10,7 +9,7 @@
 * [Install ProductBoxes](getting-started/installation.md)
 * [Quick start: your first campaign](getting-started/quick-start.md)
 * [A tour of the admin](getting-started/admin-tour.md)
-* [Update from 2.x to 3.0](getting-started/update-to-3.md)
+* [Update to 3.0](getting-started/update-to-3.md)
 
 ## Guides
 

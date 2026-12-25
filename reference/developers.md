@@ -142,25 +142,6 @@ A header that stays at the top of the window can cover a box. Say how high it is
 add_filter( 'mmbb_track_events', '__return_false' );
 ```
 
-### Show the gift wrap on the order
-
-The price of gift wrap is part of the box. To see it on the order as a line of its own, also when it is free:
-
-```php
-add_action(
-	'mmbb_box_ordered',
-	function ( $item, $box ) {
-		if ( ! empty( $box['gift']['enabled'] ) ) {
-			$item->add_meta_data( __( 'Gift wrap', 'acme' ), __( 'Yes', 'acme' ), true );
-		}
-	},
-	10,
-	2
-);
-```
-
-Customers see this line on their order, too.
-
 ### Refuse a box
 
 Allow at most one bottle in each box:

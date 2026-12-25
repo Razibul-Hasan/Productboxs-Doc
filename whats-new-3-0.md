@@ -26,7 +26,7 @@ ProductBoxes 3.0 is the biggest update so far. The admin is one clear list, the 
 
 ## A simpler admin
 
-The Dashboard and the Boxes screen are now one screen: **Campaigns**. It shows what each campaign earned in the last 30 days, where shoppers find it, and a **Live** switch to turn it on or off.
+Everything starts on one screen: **Campaigns**. It shows what each campaign earned in the last 30 days, where shoppers find it, and a **Live** switch to turn it on or off.
 
 <figure><img src=".gitbook/assets/v3.0/campaigns-list.webp" alt="The Campaigns screen: a list with the name, address, 30-day sales and a Live switch for each campaign"><figcaption><p>All your campaigns, with their results, in one list.</p></figcaption></figure>
 
@@ -75,36 +75,17 @@ All ten templates were redrawn. New campaigns use the new look from the start. P
 
 [Set the deal →](guides/discounts-and-rules.md)
 
-## Also new since 2.1
+## Also part of 3.0
 
-If you come from 2.1, you also get everything from 2.1.1, 2.2 and 2.3:
-
-| Feature | Since | Guide |
-| --- | --- | --- |
-| **Subscription plans**, with WooCommerce Subscriptions | 2.2 | [Subscription boxes](guides/subscription-boxes.md) |
-| **Sections** inside a box, each with its own minimum and maximum | 2.2 | [Extras](guides/extras.md#sections) |
-| **Products with options** on one card, with a picker | 2.2 | [Select products](guides/products.md#products-with-options) |
-| **Product search** and a **share link** | 2.2 | [Extras](guides/extras.md#easier-to-shop) |
-| **Import and export** | 2.2 | [Manage your campaigns](guides/manage-campaigns.md#move-campaigns-to-another-shop) |
-| **WPML and Polylang**, plus German, Spanish and French | 2.2 | [Languages and translation](reference/languages.md) |
-| **Example products** in the preview until you pick your own | 2.3 | [Use the campaign editor](guides/campaign-editor.md) |
-| **"How many of the same product?"** as a clear choice | 2.3 | [Select products](guides/products.md) |
-
-## What moved, and what is it called now?
-
-| In 2.1 | In 3.0 |
+| Feature | Guide |
 | --- | --- |
-| **Dashboard** and **Boxes** | **Campaigns** |
-| **Create box** | **Create campaign** |
-| **Box type** panel | **⋮ → Change the type** |
-| **Discount**, **Box sizes**, **Bundle price**, **Set discount** | **Deal** |
-| **Extras** panel on the second step | A step of its own: **Extras** |
-| **Match my site** | **Match my theme** |
-| **Published** badge | **Live** switch |
-| **Box builders are on** | **Show campaigns in the shop** |
-| **Collect box analytics** | **Count visits and sales** |
-
-The full list of settings is on the [Settings](reference/settings.md) page.
+| **Subscription plans**, with WooCommerce Subscriptions | [Subscription boxes](guides/subscription-boxes.md) |
+| **Sections** inside a box, each with its own minimum and maximum | [Extras](guides/extras.md#sections) |
+| **Products with options** on one card, with a picker | [Select products](guides/products.md#products-with-options) |
+| **Product search** and a **share link** | [Extras](guides/extras.md#easier-to-shop) |
+| **Gift wrap on the order**, with its price, for whoever packs the box | [Gift boxes](guides/gift-boxes.md#what-you-see-on-the-order) |
+| **Import and export** | [Manage your campaigns](guides/manage-campaigns.md#move-campaigns-to-another-shop) |
+| **WPML and Polylang**, plus German, Spanish and French | [Languages and translation](reference/languages.md) |
 
 ## For developers
 

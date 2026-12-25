@@ -139,12 +139,6 @@ Every template works on phones and tablets. The total and the button stay in rea
 
 <figure><img src="../.gitbook/assets/v3.0/phones.webp" alt="Four phones: a Coffee and tea box, a set from groups, a quiz and the Cocoa page design"><figcaption><p>A box, a set, a quiz and a full page on a phone.</p></figcaption></figure>
 
-## Campaigns from before 3.0
-
-They keep the look they had. When you are ready, click **Use the new look**, check the preview and save. **Use the old look again** takes you back at any time.
-
-<figure><img src="../.gitbook/assets/v3.0/old-look.webp" alt="The Look step of an older campaign with the note This campaign keeps its old look and the button Use the new look"><figcaption><p>You choose when each campaign gets the new look.</p></figcaption></figure>
-
 ## Start over
 
 **Reset the look to the template**, at the bottom of the list, brings back the look of the template. Your words, products and prices stay.

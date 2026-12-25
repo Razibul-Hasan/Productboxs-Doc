@@ -2,7 +2,7 @@
 description: What stays the same, what changes, and how to give your campaigns the new look when you are ready.
 ---
 
-# Update from 2.x to 3.0
+# Update to 3.0
 
 Updating is safe. Your campaigns, orders, analytics, blocks and shortcodes keep working, and shoppers see **no change** until you choose one.
 
@@ -15,7 +15,7 @@ Updating is safe. Your campaigns, orders, analytics, blocks and shortcodes keep 
 
 ## What changes
 
-* **The admin.** The Dashboard and the Boxes screen are now one list: **Campaigns**. See [A tour of the admin](admin-tour.md).
+* **The admin.** All your campaigns and their results are in one list: **Campaigns**. See [A tour of the admin](admin-tour.md).
 * **The editor.** Five steps in plain words: Products, Deal, Extras, Look and Publish. See [Use the campaign editor](../guides/campaign-editor.md).
 * **New campaigns** use the new look from the start.
 
@@ -56,7 +56,11 @@ You do this one campaign at a time.
 3. Click **Use the new look** and check the preview on desktop, tablet and phone.
 4. Click **Save**.
 
-<figure><img src="../.gitbook/assets/v3.0/old-look.webp" alt="The Look step of a campaign from 2.x, with the note This campaign keeps its old look and a Use the new look button"><figcaption><p>The switch sits at the top of the Look step. Nothing changes for shoppers until you save.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/v3.0/old-look.webp" alt="The Look step of a campaign, with the note This campaign keeps its old look and a Use the new look button"><figcaption><p>The switch sits at the top of the Look step. Nothing changes for shoppers until you save.</p></figcaption></figure>
+
+{% hint style="info" %}
+**Does it have a gift message?** With the old look, the names and the packing slip without prices need the [Step by step](../guides/step-by-step-flow.md) flow. With the new look they work on one page too.
+{% endhint %}
 
 {% hint style="success" %}
 **Changed your mind?** Open **Look** again and choose **Use the old look again**.
@@ -65,10 +69,6 @@ You do this one campaign at a time.
 {% hint style="warning" %}
 **You added your own CSS?** The new look has different markup, so check **Look → Custom CSS**, and any box styles in your theme, after you switch. Developers find the details under [Two looks](../reference/developers.md#two-looks).
 {% endhint %}
-
-## Coming from 1.x?
-
-That works too. ProductBoxes updates your data step by step, and your campaigns, settings, orders and analytics are kept.
 
 {% content-ref url="../whats-new-3-0.md" %}
 [whats-new-3-0.md](../whats-new-3-0.md)

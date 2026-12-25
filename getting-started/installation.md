@@ -72,7 +72,7 @@ Open **ProductBoxes** in the admin menu. On a new shop you see **Create your fir
 
 ## Which version do I have?
 
-Go to **Plugins → Installed Plugins** and look under ProductBoxes. These guides describe **3.0**. If you have 2.x, read [Update from 2.x to 3.0](update-to-3.md).
+Go to **Plugins → Installed Plugins** and look under ProductBoxes. These guides describe **3.0**. Is yours older? See [Update to 3.0](update-to-3.md).
 
 ## Next step
 

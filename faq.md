@@ -196,9 +196,9 @@ Yes. Translate the texts of your campaigns in the string translations of the plu
 
 <details>
 
-<summary>Do my boxes change when I update to version 3?</summary>
+<summary>Do my campaigns change when I update to 3.0?</summary>
 
-No. Campaigns you made before keep their look, their settings and their prices. To give one the new look, open its **Look** step and choose **Use the new look**. You can go back whenever you like. See [Update from 2.x to 3.0](getting-started/update-to-3.md).
+No. Campaigns you made before keep their look, their settings and their prices. To give one the new look, open its **Look** step and choose **Use the new look**. You can go back whenever you like. See [Update to 3.0](getting-started/update-to-3.md).
 
 </details>
 
